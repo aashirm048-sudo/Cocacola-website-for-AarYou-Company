@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us Page</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(187, 6, 36);
+            overflow-x: hidden;
+            padding: 30px 20px;
+        }
+
+
+
+        .box {
+            width: 100%;
+            max-width: 1200px;
+            min-height: 500px;
+            background-color: white;
+            border-radius: 90px;
+            margin: 0 auto;
+            padding: 40px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .box img {
+            width: 45%;
+            height: auto;
+            max-width: 500px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .content {
+            flex: 1;
+            min-width: 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(26px, 3vw, 35px);
+            color: rgb(187, 6, 36);
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: clamp(15px, 1.6vw, 20px);
+            color: black;
+            line-height: 1.5;
+        }
+
+    
+
+        .box2 {
+            width: 100%;
+            max-width: 1200px;
+            min-height: 400px;
+            background-color: white;
+            border-radius: 30px;
+            margin: 40px auto;
+            padding: 40px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        h2 {
+            font-family: 'Playball', cursive;
+            color: rgb(187, 6, 36);
+            font-size: clamp(23px, 3vw, 35px);
+            font-weight: normal;
+            line-height: 1.5;
+            flex: 1;
+        }
+
+        .box2 img {
+            width: 45%;
+            max-width: 500px;
+            height: auto;
+            max-height: 350px;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+        @media (min-width: 1201px) {
+            .box,
+            .box2 {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 900px) {
+
+            body {
+                padding: 20px;
+            }
+
+            .box {
+                padding: 30px;
+                gap: 20px;
+                border-radius: 60px;
+            }
+
+            .box2 {
+                padding: 30px;
+                gap: 20px;
+            }
+
+            .box img,
+            .box2 img {
+                width: 45%;
+            }
+
+        }
+
+        @media (max-width: 768px) {
+
+            .box {
+                flex-direction: column;
+                min-height: auto;
+                padding: 30px;
+            }
+
+            .box img {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .content {
+                width: 100%;
+            }
+
+            .box2 {
+                flex-direction: column;
+                min-height: auto;
+                padding: 30px;
+            }
+
+            h2 {
+                text-align: center;
+            }
+
+            .box2 img {
+                width: 100%;
+                max-width: 100%;
+                max-height: none;
+            }
+
+        }
+
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .box {
+                padding: 20px;
+                border-radius: 35px;
+            }
+
+            .box img {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 28px;
+                margin-bottom: 15px;
+            }
+
+            p {
+                font-size: 15px;
+                line-height: 1.6;
+            }
+
+            .box2 {
+                padding: 20px;
+                border-radius: 25px;
+                margin-top: 25px;
+            }
+
+            h2 {
+                font-size: 25px;
+                line-height: 1.5;
+                text-align: center;
+            }
+
+            .box2 img {
+                width: 100%;
+                height: auto;
+                max-height: none;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+
+        <img
+            src="./images/about-coke.png"
+            alt="Coca-Cola Factory"
+        >
+        <div class="content">
+            <h1>About Us</h1>
+            <p>
+                Coca-Cola is a carbonated soft drink sold in stores,
+                restaurants and vending machines internationally.
+                It is produced by The Coca-Cola Company of Atlanta,
+                Georgia, and is often referred to simply as Coke.
+                The drink was invented in the late 19th century by
+                John Pemberton and was bought out by businessman
+                Asa Griggs Candler, whose marketing tactics led
+                Coca-Cola to its dominance of the world soft-drink
+                market throughout the 20th century.
+            </p>
+        </div>
+    </div>
+    <br>
+    <div class="box2">
+        <h2>
+            The fizziness, the unique taste and the relieved
+            sensation after drinking coke definitely keeps
+            me going for more!
+        </h2>
+
+        <img
+            src="./images/cocacola bottle 1 .png"
+            alt="Coca-Cola Bottle"
+        >
+    </div>
+</body>
+</html>
